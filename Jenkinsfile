@@ -1,23 +1,3 @@
-pipeline {
-    agent any
+@Library('shared-library') _
 
-    stages {
-        stage('Build') {
-            steps {
-                echo 'Building project...'
-            }
-        }
-
-        stage('Test') {
-            steps {
-                echo 'Testing project...'
-            }
-        }
-
-        stage('Deploy') {
-            steps {
-                echo 'Deploying project...'
-            }
-        }
-    }
-}
+standardPipeline()
